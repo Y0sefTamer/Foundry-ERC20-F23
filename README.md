@@ -1,66 +1,64 @@
-## Foundry
+# Foundry-ERC20-F23
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+Foundry-ERC20-F23 is a simple ERC20 token implementation built using Foundry.
 
-Foundry consists of:
+This project demonstrates how to write, test, and deploy an ERC20 smart contract on Ethereum-compatible networks using Solidity and Foundry.
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+---
 
-## Documentation
+## Tech Stack
 
-https://book.getfoundry.sh/
+- Solidity  
+- Foundry  
+- Forge  
+- Anvil  
 
-## Usage
+---
 
-### Build
+## Project Structure
+Foundry-ERC20-F23/
+│
+├── src/ # Smart contracts
+├── test/ # Unit tests
+├── script/ # Deployment scripts
+├── lib/ # Dependencies
+└── foundry.toml # Configuration file
 
-```shell
-$ forge build
-```
 
-### Test
+---
 
-```shell
-$ forge test
-```
+## Installation
 
-### Format
+### Install Foundry (if not installed)
 
-```shell
-$ forge fmt
-```
+```bash
+curl -L https://foundry.paradigm.xyz | bash
+foundryup
 
-### Gas Snapshots
+Clone the Repository
+git clone https://github.com/your-username/Foundry-ERC20-F23.git
+cd Foundry-ERC20-F23
+Install Dependencies
+forge install
+Build
+forge build
+Run Tests
+forge test
+Deploy Locally
+Start Anvil
+anvil
+Deploy the Contract
+forge script script/Deploy.s.sol --broadcast --rpc-url http://127.0.0.1:8545
+Purpose
 
-```shell
-$ forge snapshot
-```
+This project was built for learning and practicing:
 
-### Anvil
+ERC20 Standard
 
-```shell
-$ anvil
-```
+Smart Contract Testing
 
-### Deploy
+Deployment using Foundry
 
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
+License
 
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
-```
+MIT

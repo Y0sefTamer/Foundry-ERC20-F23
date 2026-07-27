@@ -49,6 +49,7 @@ Start Anvil
 anvil
 Deploy the Contract
 forge script script/Deploy.s.sol --broadcast --rpc-url http://127.0.0.1:8545
+```
 Purpose
 
 This project was built for learning and practicing:
